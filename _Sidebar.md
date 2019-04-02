@@ -5,7 +5,7 @@
 * [Data Downloads](Data-Downloads)
   * [Download with Aspera](Download-With-Aspera)
   * [Download File and Sample metadata](Download-With-Portal)
-  * [Exporting Data to Terra](Exporting-Data-To-Terra)
 * [Data Model](Data-Model)
 * [Data Submissions](Data-Submissions)
+* [Exporting Data to Terra](Exporting-Data-To-Terra)
 * [Metadata](Metadata)
