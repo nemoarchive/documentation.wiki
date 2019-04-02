@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-# Summary
+# Browsing Data in the NeMO Portal
 
 This page describes how to use the [NeMO Data Portal](http://portal.nemoarchive.org/) for searching and downloading data that were generated during the course of this project.
 
@@ -29,22 +29,22 @@ The NeMO Data Portal provides a simple faceted search query to help identify dat
 
 [[site_figures/nemo_data_portal/nemo-data-landing-page.png]]
 
-All the pre-configured facets are shown in the facets panel. Facets can be attributes associated with samples, attributes such as projects, studies, organisms, or attributes specific to files, such as file types or formats. These are organized as two tabs in the Facet Panel, the <b>Samples</b> tab and the <b>Files</b> tab. The facets are organized into categories, for instance here the sample facet categories are <i>Projects</i> and <i>Studies</i>. The numbers next to the facet entries point to the number of samples that are associated with this particular attribute. For instance in the figure above, 40 samples were of the "methylation" modality type. As you click on the facets the page dynamically updates the number of samples, files, and data volume that match the selected criteria.
+All the pre-configured facets are shown in the facets panel. Facets can be attributes associated with samples, attributes such as projects, studies, organisms, or attributes specific to files, such as file types or formats. These are organized as two tabs in the Facet Panel, the **Samples** tab and the **Files** tab. The facets are organized into categories, for instance here the sample facet categories are *Projects* and *Studies*. The numbers next to the facet entries point to the number of samples that are associated with this particular attribute. For instance in the figure above, 40 samples were of the "methylation" modality type. As you click on the facets the page dynamically updates the number of samples, files, and data volume that match the selected criteria.
 
-To select all the samples that originated from <i>marmosets</i>, select the appropriate facet.  This will update the display to show all samples and files that derive from marmosets, including fastq, BAM, TSV counts, and MEX counts bundles, if available. See figure below.
+To select all the samples that originated from *marmosets*, select the appropriate facet.  This will update the display to show all samples and files that derive from marmosets, including fastq, BAM, TSV counts, and MEX counts bundles, if available. See figure below.
 
 [[site_figures/nemo_data_portal/nemo-data-select-study.png]]
 
 Once you have selected the study, you can use other facets if applicable to further narrow down the data. In this case there are no additional criteria to narrow down the files.
 
-Once you have narrowed down the data, click on the <b>Files</b> tab to show a list of files that match the search criterion or you can click on the <b>Add all files to the Cart</b> button to add all the files to the cart.
+Once you have narrowed down the data, click on the **Files** tab to show a list of files that match the search criterion or you can click on the **Add all files to the Cart** button to add all the files to the cart.
 
 
 [top](#top)
 
 ## Step 3. Add To Shopping Cart <a name="add-to-shopping-cart"></a>
 
-Once you have narrowed down your search to identify the samples and files, you may click on the <b>Files</b> to see a listing of the files that match the search criteria. The files list table shows some basic information about the file including the access type, URL, the data category, file format, and size.
+Once you have narrowed down your search to identify the samples and files, you may click on the **Files** to see a listing of the files that match the search criteria. The files list table shows some basic information about the file including the access type, URL, the data category, file format, and size.
 
 [[site_figures/nemo_data_portal/nemo-add-to-shopping-cart.png]]
 
@@ -68,10 +68,10 @@ The user can download the manifest file(s) which includes the information needed
 
 [[site_figures/nemo_data_portal/nemo-download-manifest.png]]
 
-Click on the <b>Download->Manifest</b> menu item (see highlighted box in Figure above) to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the <b>File Metadata</b> file.
+Click on the **Download->Manifest** menu item (see highlighted box in Figure above) to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the **File Metadata** file.
 
 
-<b><i>Metadata Manifest File Example</i></b>
+***Metadata Manifest File Example***
 ```
 sample_id	project_id	sample_anatomical_region	sample_organism	sample_library_method	sample_modality	sample_technique	sample_transgenic_line	study_full_name	project_name	project_grant	project_lab	project_organization	subject_subtype
 marm022_PFCdl_sl02	c1f151ed-31e5-4534-9de2-7e34bdb58d32	Brain	Marmoset	snRNA-seq	Transcriptome	Drop-seq	Unknown	feng_transcriptome_marmoset_10X	BICCN	Feng	Feng	Massachusetts Institute Of Technology	feng_feng
@@ -80,7 +80,7 @@ marm022_PFCdl_sl02	c1f151ed-31e5-4534-9de2-7e34bdb58d32	Brain	Marmoset	snRNA-seq
 marm022_Temp_sl07	c1f151ed-31e5-4534-9de2-7e34bdb58d32	Brain	Marmoset	snRNA-seq	Transcriptome	Drop-seq	Unknown	feng_transcriptome_marmoset_10X	BICCN	Feng	Feng	Massachusetts Institute Of Technology	feng_feng
 ```
 
-<b><i>File Manifest</i></b>
+***File Manifest***
 ```
 file_id	md5	size	urls	sample_id
 e7284e8e-1d8e-4140-824c-cac562f5c41c	2a4d123abdd72cf199c5ae4ee1ac46d7	1701160960	gs://nemo-public/biccn/grant/feng/transcriptome/scell/raw/CJACCHUS_001_marm022_PFCdl_sl02/H7TLTDMXX.1.0.marm022_PFCdl_sl02.AGGCAGAA.unmapped.fastq.tar,https://data.nemoarchive.org/biccn/grant/feng/transcriptome/scell/raw/CJACCHUS_001_marm022_PFCdl_sl02/H7TLTDMXX.1.0.marm022_PFCdl_sl02.AGGCAGAA.unmapped.fastq.tar	marm022_PFCdl_sl02
@@ -89,6 +89,6 @@ a4fe2dcb-4e54-4fff-9420-bbfdc1b1478e	a327494b60bf2cb043ed2032298f0f61	1687654400
 f23d1138-89c7-45d8-b6df-f189f6461ef4	266c61e1796a1de276eded5a3e464e8c	2996592640	gs://nemo-public/biccn/grant/feng/transcriptome/scell/raw/CJACCHUS_001_marm022_Temp_sl07/H7TLTDMXX.1.1.marm022_Temp_sl07.CGTACTAG.unmapped.fastq.tar,https://data.nemoarchive.org/biccn/grant/feng/transcriptome/scell/raw/CJACCHUS_001_marm022_Temp_sl07/H7TLTDMXX.1.1.marm022_Temp_sl07.CGTACTAG.unmapped.fastq.tar	marm022_Temp_sl07
 ```
 
-Once you have the manifest files on your computer use the <b>Portal Client</b> to download the files described in the manifest files to your computer.
+Once you have the manifest files on your computer use the **Portal Client** to download the files described in the manifest files to your computer.
 
 [top](#top)
