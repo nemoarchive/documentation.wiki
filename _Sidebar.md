@@ -1,7 +1,7 @@
 
 * [Overview](Home)
-* [Data Browsing](data-browsing/Main)
-  * [Search for Data in the NeMO Portal](data-browsing/search-in-nemo-portal)
+* [Data Browsing](data-browsing/Main.md)
+  * [Search for Data in the NeMO Portal](data-browsing/Search-In-Nemo-Portal.md)
 * [Data Downloads](data-downloads/Main)
   * [Download with Aspera](data-downloads/Download-With-Aspera)
   * [Download File and Sample metadata](data-downloads/Download-With-Portal)
