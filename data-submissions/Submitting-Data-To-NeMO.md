@@ -11,6 +11,7 @@ Please substitute your grant abbreviation, and lab name (use grant abbreviation 
 You may use Aspera to copy the contents of the directory recursively, or alternately and preferable, you can create a submission tar and upload the tar to us. To verify that the files transferred to us are not corrupted we use MD5 checksums to validate the transfer. So please submit the MD5 checksums with you data uploads. See the [section below](#md5-checksum) for generating the MD5 checksums and the file format.
 
 For example, for a submission.tar.gz file, the unpacked structure would look something like:
+```
 submission.tar.gz
 ├── md5sums.txt
 └── my_lab
@@ -25,13 +26,15 @@ submission.tar.gz
             │   └── C
             └── raw
                 └── D
-
+```
 ## MD5 Checksum Format <a name="md5-checksum"></a>
 The checksum file must be named "md5sums.txt" (all lower case, with Unix line endings). It should be placed in the root of the tarball submission. File format is to be compatible with the standard `md5sum` utility, that is:
 <128-bit hexadecimal md5 checksum><2 spaces><file path relative to tarball root>
 
 Then the contents of the md5sums.txt checksum file would be in the format below (this example shows dummy checksums and filenames):
+```
 b71aacdabe99a51474ba84fa03ec61ec  my_lab/chromatin/sncell/processed/C
 24c37182df9ead481be538a4dcecf641  my_lab/chromatin/sncell/raw/D
 6cbc24a41a4c28ff1eeec14ccf70e3cc  my_lab/chromatin/bulk/processed/A
 4253c8c3af0c12a9188f5342841d4ec9  my_lab/chromatin/bulk/raw/B
+```
