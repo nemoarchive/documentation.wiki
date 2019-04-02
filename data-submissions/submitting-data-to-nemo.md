@@ -6,6 +6,6 @@ Presently data submissions are accomplished by uploading data to the archive usi
 
 To make the data easily findable by end users we have established a consistent directory structure for the projects and studies in the repository that is shown in the figure below. We request that you please adhere to the same directory structure for your data. Please create this directory structure and place files where necessary before uploading. You do not need to include directories that will be empty.
 
-[[site_figures/nemo_data_portal/nemo-upload-directory-structure.png]]
+![NeMO Upload Directory Structure](site_figures/nemo_data_portal/nemo-upload-directory-structure.png])
 
 Please substitute your grant abbreviation, and lab name (use grant abbreviation if a single lab is generating data).
