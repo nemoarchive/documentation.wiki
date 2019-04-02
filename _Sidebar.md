@@ -1,7 +1,7 @@
 
 * [Overview](Home)
-* [Data Browsing](https://github.com/nemoarchive/documentation/wiki/data-browsing/Main)
-  * [Search for Data in the NeMO Portal](https://github.com/nemoarchive/documentation/wiki/data-browsing/Search-In-Nemo-Portal)
+* [Data Browsing](Data-Browsing/Main)
+  * [Search for Data in the NeMO Portal](Data-Browsing/Search-In-Nemo-Portal)
 * [Data Downloads](https://github.com/nemoarchive/documentation/wiki/data-downloads/Main)
   * [Download with Aspera](https://github.com/nemoarchive/documentation/wiki/data-downloads/Download-With-Aspera)
   * [Download File and Sample metadata](https://github.com/nemoarchive/documentation/wiki/data-downloads/Download-With-Portal)
