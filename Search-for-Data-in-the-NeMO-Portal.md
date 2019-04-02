@@ -1,5 +1,7 @@
 <a name="top"></a>
+
 # Summary
+
 This page describes how to use the [NeMO Data Portal](http://portal.nemoarchive.org/) for searching and downloading data that were generated during the course of this project.
 
 This will include the following steps:
@@ -12,6 +14,7 @@ This will include the following steps:
 
 
 ## Step 1. Go to the NeMO Portal <a name="go-to-the-nemo-portal"></a>
+
 Please go to [NeMO Portal](http://portal.nemoarchive.org/), the data portal that provides a summary of the data as well as faceted and advanced search tools to identify data of interest. Here is what the site should look like.
 
 [[site_figures/nemo_data_portal/nemo-main-landing-page.png]]
@@ -21,6 +24,7 @@ The main landing page shows the summary of the data as a bar graph (number of sa
 The user may also click on one of the pre-defined queries on the left hand side to either look at the number of samples or files that match the criteria. For instance, one of the queries is to select all the samples or file bundles where the file type is FASTQ and the organism sampled is mouse. Clicking on the two buttons will filter the data for just this one study.
 
 ## Step 2. Faceted Search <a name="faceted-search"></a>
+
 The NeMO Data Portal provides a simple faceted search query to help identify data of interest. The data page has a faceted search box on the left where the user may select one or more of the facets to filter down the samples of interest (See #1 in figure). On the top is the search box that dynamically shows the query being generated when the users selects or deselects a particular facet (See #2 in figure). On the right is a summary section that shows the summary of the currently selected data organized using different attributes (See #3 in figure).
 
 [[site_figures/nemo_data_portal/nemo-data-landing-page.png]]
@@ -39,6 +43,7 @@ Once you have narrowed down the data, click on the <b>Files</b> tab to show a li
 [top](#top)
 
 ## Step 3. Add To Shopping Cart <a name="add-to-shopping-cart"></a>
+
 Once you have narrowed down your search to identify the samples and files, you may click on the <b>Files</b> to see a listing of the files that match the search criteria. The files list table shows some basic information about the file including the access type, URL, the data category, file format, and size.
 
 [[site_figures/nemo_data_portal/nemo-add-to-shopping-cart.png]]
@@ -52,6 +57,7 @@ The shopping cart icon on the top right of the page will display the number of i
 [top](#top)
 
 ## Step 4. Download Manifest File <a name="download-manifest-file"></a>
+
 The data portal has been designed to optimize bulk data downloads. Although the user can use the URLs to download individual files, we recommend that users use the bulk downloading capability. Bulk downloads are accomplished by creating a file manifest of the items in the cart. This file manifest can be used in conjunction with the [Portal Client](https://github.com/IGS/portal_client) or you may write a simple command line script to iterate over the manifest file to download the data.
 
 Click on the shopping cart icon in the top-right of the screen to view the contents of the shopping cart. The details include a summary of the contents including the file count, and the data volume. In addition it gives a listing of the files with some details (See Figure below).
@@ -65,7 +71,7 @@ The user can download the manifest file(s) which includes the information needed
 Click on the <b>Download->Manifest</b> menu item (see highlighted box in Figure above) to download the manifest file to the local computer. You may also optionally download the metadata associated with the files in the manifest by downloading the <b>File Metadata</b> file.
 
 
-<B><i>Metadata Manifest File Example</i></b>
+<b><i>Metadata Manifest File Example</i></b>
 ```
 sample_id	project_id	sample_anatomical_region	sample_organism	sample_library_method	sample_modality	sample_technique	sample_transgenic_line	study_full_name	project_name	project_grant	project_lab	project_organization	subject_subtype
 marm022_PFCdl_sl02	c1f151ed-31e5-4534-9de2-7e34bdb58d32	Brain	Marmoset	snRNA-seq	Transcriptome	Drop-seq	Unknown	feng_transcriptome_marmoset_10X	BICCN	Feng	Feng	Massachusetts Institute Of Technology	feng_feng

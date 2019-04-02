@@ -1,4 +1,4 @@
-## Very brief instructions (to be fleshed out later).
+# Very brief instructions (to be fleshed out later).
 
 1. Search for data at the [NeMO data portal](http://portal.nemoarchive.org) using the instructions for searching described in the [Details](Search-for-Data-in-the-NeMO-Portal).
 2. Add files to cart. [Details](Search-for-Data-in-the-NeMO-Portal#add-to-shopping-cart).
