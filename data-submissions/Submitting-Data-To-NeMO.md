@@ -4,6 +4,57 @@ Presently data submissions are accomplished by uploading data to the archive usi
 
 To make the data easily findable by end users we have established a consistent directory structure for the projects and studies in the repository that is shown in the figure below. We request that you please adhere to the same directory structure for your data. Please create this directory structure and place files where necessary before uploading. You do not need to include directories that will be empty.
 
+```
+biccn
+└── grant
+    ├── cemba
+    │   ├── callaway
+    │   │   └── projection
+    │   │       ├── bulk
+    │   │       │   ├── processed
+    │   │       │   │   ├── align
+    │   │       │   │   └── peaks
+    │   │       │   └── raw
+    │   │       └── sncell
+    │   │           ├── processed
+    │   │           │   ├── align
+    │   │           │   └── peaks
+    │   │           └── raw
+    │   └── ecker
+    │       ├── chromatin
+    │       │   └── scell
+    │       │       ├── processed
+    │       │       │   ├── align
+    │       │       │   └── counts
+    │       │       └── raw
+    │       └── methylation
+    │           ├── bulk
+    │           │   ├── processed
+    │           │   │   ├── align
+    │           │   │   └── peaks
+    │           │   └── raw
+    │           └── scell
+    │               ├── processed
+    │               │   ├── align
+    │               │   ├── allc
+    │               │   ├── counts
+    │               │   └── peaks
+    │               └── raw
+    ├── devhu
+    │   └── kriegstein
+    │       └── transcriptome
+    │           ├── scell
+    │           │   └── processed
+    │           │       └── counts
+    │           └── sncell
+    │               └── processed
+    │                   └── counts
+    └── feng
+        └── feng
+            └── transcriptome
+                └── scell
+                    └── raw
+```
 ![NeMO Upload Directory Structure](site_figures/nemo_data_portal/nemo-upload-directory-structure.png)
 
 Please substitute your grant abbreviation, and lab name (use grant abbreviation if a single lab is generating data). For instance in the above image <i>cemba</i> is the grant name, and <i>ecker</i> is the lab name.
