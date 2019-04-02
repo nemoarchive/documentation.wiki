@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-# Exporting Data to the Terra Platform
+# Summary
 
 This walkthrough teaches you how to export the selected files and metadata from NeMO to be accessible within the Terra data platform.  Terra is a cloud-native platform that allows users to access data from a wide collection of data portals, and use this data in ready-to-use bioinformatics workflows.
 
