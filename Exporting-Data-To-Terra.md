@@ -16,10 +16,10 @@ In order to start the process of exporting the file and sample metadata to Terra
 
 After the metadata has been converted and copied, a new window should pop up from Terra.  If the user is not logged into Terra using an existing Google account, the site will ask the user to log in first.  Once it is confirmed the user is logged in, the user will be redirected where he/she will be asked to either select an existing destination workspace or create a new workspace (see image below).
 
-![Terra workspace selection](terra/terra-import.png)
+![Terra workspace selection](site_figures/terra/terra-import.png)
 
 Once the workspace destination is selected, click "Import".  The user will then be redirected to his or her dashboard for this given workspace.  Both the file and sample metadata should now be available to use with Terra's various services and workflows.  In the picture below, if the "File Set" table is corrected, there will be file_set_id entry with 4 files associated.
 
-![Terra workspace dashboard](terra/terra-dashboard-files.png)
+![Terra workspace dashboard](site_figures/terra/terra-dashboard-files.png)
 
 [top](#top)
