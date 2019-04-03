@@ -3,7 +3,7 @@
 * [Data Browsing](Data-Browsing)
   * [Search for Data in the NeMO Portal](Browsing-in-the-NeMO-Portal)
 * [Data Downloads](Data-Downloads)
-  * [Download with Aspera](Download-With-Aspera)
+  * [Download with Aspera](Download-with-Aspera)
   * [Download File and Sample Metadata](Download-Metadata-with-the-Portal)
 * [Data Model](Data-Model)
 * [Data Submissions](Data-Submissions)
