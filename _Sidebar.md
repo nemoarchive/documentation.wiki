@@ -5,7 +5,7 @@
   * [Search for Data in the NeMO Portal](Search-In-Nemo-Portal)
 * [Data Downloads](Data-Downloads)
   * [Download with Aspera](Download-With-Aspera)
-  * [Download File and Sample metadata](Download-With-Portal)
+  * [Download File and Sample Metadata](Download-Metadata-with-the-Portal)
 * [Data Model](Data-Model)
 * [Data Submissions](Data-Submissions)
   * [Submit Data to NeMO](Submitting-Data-To-NeMO)
