@@ -59,7 +59,9 @@ biccn
 
 Please substitute your grant abbreviation, and lab name (use grant abbreviation if a single lab is generating data). For instance in the above image <i>cemba</i> is the grant name, and <i>ecker</i> is the lab name.
 
-You may use Aspera to copy the contents of the directory recursively, or alternately and preferable, you can create a submission tar and upload the tar to us. To verify that the files transferred to us are not corrupted we use MD5 checksums to validate the transfer. So please submit the MD5 checksums with you data uploads. See the [section below](#md5-checksum) for generating the MD5 checksums and the file format.
+You may use Aspera to copy the contents of the directory recursively, or alternately and preferably, you can create a submission tar and upload the tar to us.
+
+To verify that the files transferred to us are not corrupted we use MD5 checksums to validate the transfer. So please submit the MD5 checksums with your data uploads. See the [section below](#md5-checksum) for generating the MD5 checksums and the specific file format to submit the MD5 checksums.
 
 For example, for a submission.tar.gz file, the unpacked structure would look something like:
 ```
