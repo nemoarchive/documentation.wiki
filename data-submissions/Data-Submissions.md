@@ -1,6 +1,6 @@
 # Data Submissions
 
-This section describes the process that data submitters can use to send data to the NeMO Archive. Data submitted to NeMO falls in three broad categories, data that can be freely distributed with the wider research community, data that needs to be embargoed, and data that can only be distributed to a select group of users because of the nature of the data, i.e., it is human data that has special consent requirements and needs approval from NIH for data access.
+This section describes the process that data submitters can use to send data to the NeMO Archive. Data submitted to NeMO falls in three broad categories; data that can be freely distributed with the wider research community, data that needs to be embargoed, and restricted data that can only be distributed to a select group of users because of the nature of the data, i.e., it is human data that has special consent requirements and needs approval from NIH for data access.
 
 Please see the [Submitting Data to NeMO](Submitting-Data-To-NeMO) section to submit data that can be freely distributed with the wider research community. Currently we do not have a mechanism to embargo data, so please hold off on submitting that data till you are ready to share with the wider research community. For data that is restricted please see the instructions in the [Submitting Restricted Data](Submitting-Restricted-Data) section.
 
