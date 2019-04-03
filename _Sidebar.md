@@ -2,7 +2,7 @@
 * [Overview](Home)
 * [Data Browsing](Data-Browsing)
   * [Browse Data Using HTTP](HTTP-Data-Browsing)
-  * [Search for Data in the NeMO Portal](Search-In-Nemo-Portal)
+  * [Search for Data in the NeMO Portal](Browsing-in-the-NeMO-Portal)
 * [Data Downloads](Data-Downloads)
   * [Download with Aspera](Download-with-Aspera)
   * [Download with Portal Client](Download-with-client)
