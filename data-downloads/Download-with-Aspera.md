@@ -14,7 +14,7 @@ Once the Aspera client has been successfully installed, transfers to and from th
 
 Commands to initiate a download result in a prompt for your password.
 
-## Downloading with the Aspera client uses the following syntax
+Downloading with the Aspera client uses the following syntax
 
 ```bash
 ascp [-l <Maximum download speed>] [-k 2] [-m <Minimum download speed>] [-Q] [-T] \
