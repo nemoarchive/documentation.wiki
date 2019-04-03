@@ -1,6 +1,7 @@
 
 * [Overview](Home)
 * [Data Browsing](Data-Browsing)
+  * [Browse Data Using HTTP](HTTP-Data-Browsing)
   * [Search for Data in the NeMO Portal](Search-In-Nemo-Portal)
 * [Data Downloads](Data-Downloads)
   * [Download with Aspera](Download-With-Aspera)
