@@ -55,7 +55,6 @@ biccn
                 └── scell
                     └── raw
 ```
-![NeMO Upload Directory Structure](site_figures/nemo_data_portal/nemo-upload-directory-structure.png)
 
 Please substitute your grant abbreviation, and lab name (use grant abbreviation if a single lab is generating data). For instance in the above image <i>cemba</i> is the grant name, and <i>ecker</i> is the lab name.
 
