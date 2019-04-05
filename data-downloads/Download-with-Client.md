@@ -3,26 +3,14 @@
 Python-based client for downloading data files hosted by the an instance of
 the portal software developed by the GDC and further modified by the
 Institute for Genome Sciences (IGS). There are several portals running on the
-internet to support various research efforts. Notably, the Human Microbiome
-Project Data Analysis and Coordination Center (hmpdacc.org) uses the portal
+internet to support various research efforts. Notably, the NeMO Archive uses the portal
 to enable data exploration and download. The client accepts a *manifest file*
 as an input. This file contains URLs to the files to be downloaded. Manifest
 files can be generated using the shopping cart functionality of the portal's
 query interface.
 
 ## Installation
-
-NOTE: These instructions pertain to v1.4.4 of the Portal Client.  Change the version number in the download path accordingly to get the desired version.
-
-To obtain the portal client, download and unzip the [following package](https://github.com/IGS/portal_client/archive/v1.4.4.zip).  The "portal_client" utility will be present in the unzipped directory.
-
-Alternative, to download and unzip from the command-line:
-
-```bash
-curl -sL -o portal_client.zip https://github.com/IGS/portal_client/archive/v1.4.4.zip
-unzip portal_client.zip # Extracts directory "portal_client-1.4.4" into current directory
-rm -f portal_client.zip    
-```
+The IGS portal client can be downloaded from [here](https://github.com/IGS/portal_client).
 
 ## Usage
 

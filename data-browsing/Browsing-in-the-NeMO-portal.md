@@ -10,7 +10,7 @@ This will include the following steps:
 2. Use [faceted or advanced search](#faceted-search) to identify the datasets of interest
 3. Add the files of interest to the [shopping cart](#add-to-shopping-cart)
 4. Download the [manifest file(s)](Download-Metadata-with-the-Portal)
-5. Use the [IGS portal client](#igs-portal-client) to download the files using the data manifest file
+5. Use the [IGS portal client](Download-with-Client) to download the files using the data manifest file
 
 
 ## Step 1. Go to the NeMO Portal <a name="go-to-the-nemo-portal"></a>
@@ -44,7 +44,11 @@ Once you have narrowed down the data, click on the **Files** tab to show a list 
 
 ### Advanced Searches <a name="advanced-search"></a>
 
-The "Advanced Search" feature is meant to be similar to how one would query a database directly. Each query requires the following general format:
+The "Advanced Search" feature is meant to be similar to how one would query a database directly. To start an advanced search, click the "Advanced" button from the Data Summary page (see figure below.)
+
+![NeMO Advanced Search button](site_figures/nemo_data_portal/advanced-search.png)
+
+Each query requires the following general format:
 
 ```bash
 (property) (comparison operator) (value)
@@ -54,9 +58,11 @@ The property is what you want to search on. The comparison operator is how you w
 
 For example:
 
-project.name = "BICCN"
+**project.name = "BICCN"** (see figure below)
+![NeMO Advanced Query](site_figures/nemo_data_portal/advanced-query.png)
 
-The results of this query will be only those samples and files that are associated with the project name "BICCN".
+
+After clicking "Submit Query", the results of this query will be only those samples and files that are associated with the project name "BICCN".  The summary pie charts will also be updated based on this search.
 
 Try type this query in the interface and observe how auto-complete helps along the way. Auto-complete should be used for every query as it pulls directly from the database and makes sure you are searching by a valid property, comparison operator, and value. Thus, if you use auto-complete and find no results in your query, you know you have entered combinations of property+comparison operator+value which do not exist. It is also helpful to navigate through the values found as this consists of all the values that currently exist in the database for that particular property.
 
