@@ -42,6 +42,24 @@ Once you have narrowed down the data, click on the **Files** tab to show a list 
 
 [top](#top)
 
+### Advanced Searches <a name="advanced-search"></a>
+
+The "Advanced Search" feature is meant to be similar to how one would query a database directly. Each query requires the following general format:
+
+```bash
+(property) (comparison operator) (value)
+```
+
+The property is what you want to search on. The comparison operator is how you want to relate your value to your property. Your value is what you want to subset your property by.
+
+For example:
+
+project.name = "BICCN"
+
+The results of this query will be only those samples and files that are associated with the project name "BICCN".
+
+Try type this query in the interface and observe how auto-complete helps along the way. Auto-complete should be used for every query as it pulls directly from the database and makes sure you are searching by a valid property, comparison operator, and value. Thus, if you use auto-complete and find no results in your query, you know you have entered combinations of property+comparison operator+value which do not exist. It is also helpful to navigate through the values found as this consists of all the values that currently exist in the database for that particular property.
+
 ## Step 3. Add To Shopping Cart <a name="add-to-shopping-cart"></a>
 
 Once you have narrowed down your search to identify the samples and files, you may click on the **Files** to see a listing of the files that match the search criteria. The files list table shows some basic information about the file including the access type, URL, the data category, file format, and size.
