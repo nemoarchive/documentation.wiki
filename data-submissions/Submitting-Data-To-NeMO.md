@@ -81,6 +81,7 @@ submission.tar.gz
 ```
 ## MD5 Checksum Format <a name="md5-checksum"></a>
 The checksum file must be named "md5sums.txt" (all lower case, with Unix line endings). It should be placed in the root of the tarball submission. File format is to be compatible with the standard `md5sum` utility, that is:
+
 ```<128-bit hexadecimal md5 checksum><2 spaces><file path relative to tarball root>```
 
 Then the contents of the md5sums.txt checksum file would be in the format below (this example shows dummy checksums and filenames):
