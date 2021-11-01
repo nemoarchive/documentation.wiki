@@ -41,6 +41,8 @@ Once a valid token has been generated, one can use it to retrieve one's submissi
 
 `$ curl -X GET https://nemoarchive.org/api/submission.php -H "Authorization: Bearer XXXXXXXXXXXXXXXXXXX"`
 
+In this example, one would replace the repeated X characters with the actual JWT token that was previously obtained. Do not share your token. Treat it as a sensitive piece of information, just as your password.
+
 # Interpreting the results
 ```
 {
